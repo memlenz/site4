@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Memlenz — Développeur Web | Sites Audacieux & Performants</title>
+  <meta name="description"
+    content="Memlenz — Développeur web : design assumé, performance, SEO et réalisations démontrées.">
+
+  <!-- Polices premium : titre serif + texte sans-serif -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Playfair+Display:wght@600;700;800&display=swap"
+    rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+  <header>
+    <div class="container top">
+      <div class="brand">
+        <div class="logo">Memlenz</div>
+        <div class="tag">Développeur • Designer d'expériences</div>
+      </div>
+
+      <nav aria-label="Navigation principale">
+        <ul>
+          <li><a href="#accueil">Accueil</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#works">Réalisations</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="menu-toggle" aria-expanded="false" aria-controls="mobile-nav">Menu</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- HERO -->
+    <section class="hero" id="accueil">
+      <div class="content reveal">
+        <div class="eyebrow">Conception & Performance</div>
+        <h1>Je conçois des sites qui s’imposent — clairs, rapides et mémorables.</h1>
+        <p>Allier esthétique assumée, architecture technique robuste et référencement réel. Travail sur-mesure pour
+          marques ambitieuses qui veulent exister en ligne.</p>
+
+        <div class="cta-row">
+          <button class="btn btn-primary"
+            onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Démarrer le projet</button>
+          <a class="btn btn-outline" href="#works">Voir mes réalisations</a>
+        </div>
+      </div>
+
+      <aside class="visual reveal" aria-hidden="true">
+        <!-- Décor SVG diagonal -->
+        <svg width="420" height="420" viewBox="0 0 420 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="0" y="0" width="420" height="420" rx="28" fill="url(#g)" />
+          <defs>
+            <linearGradient id="g" x1="0" x2="1">
+              <stop offset="0" stop-color="#7B3FF2" stop-opacity="0.12" />
+              <stop offset="1" stop-color="#D4A017" stop-opacity="0.12" />
+            </linearGradient>
+          </defs>
+        </svg>
+
+        <!-- Mockup simplifiée pour donner la sensation d'une interface premium -->
+        <div class="mock-site" role="presentation">
+          <div class="bar">
+            <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+          </div>
+          <div class="hero-block">Exemple : Landing page premium</div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services" id="services">
+      <h2 class="reveal">Ce que je fais</h2>
+
+      <div class="grid">
+        <article class="card reveal">
+          <h3>Design à forte identité</h3>
+          <p>Direction visuelle sur-mesure : typographie choisie, hiérarchie forte, images et micro-interactions
+            travaillées pour marquer la mémoire.</p>
+        </article>
+
+        <article class="card reveal">
+          <h3>Performance & SEO technique</h3>
+          <p>Architecture rapide (server-side rendering, optimisation d'assets, bon usage du cache) pour convertir et
+            durer dans le temps.</p>
+        </article>
+
+        <article class="card reveal">
+          <h3>Back-end fiable</h3>
+          <p>Django, API REST, intégration email professionnelle : code lisible, tests et déploiement continu.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- WORKS / PROJETS -->
+    <section class="works" id="works">
+      <h2 class="reveal">Réalisations & Concepts</h2>
+
+      <div class="works-grid">
+        <article class="project reveal">
+          <div class="thumb">Brand & e‑commerce</div>
+          <h4>Maison Astre — site e‑commerce</h4>
+          <p>Design luxe, parcours commandes optimisé, SEO catégorie produit et performance 90+.</p>
+        </article>
+
+        <article class="project reveal">
+          <div class="thumb">Dashboard</div>
+          <h4>Control Panel — Dashboard analytique</h4>
+          <p>Interfaces claires pour données complexes, interactivité et export CSV.</p>
+        </article>
+
+        <article class="project reveal">
+          <div class="thumb">Landing campaign</div>
+          <h4>Lancement produit — Page d’activation</h4>
+          <p>Copywriting ciblé, A/B tests, optimisation taux de conversion.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+      <h2 class="reveal">Votre projet — parlons-en</h2>
+
+      <div class="form">
+        <form action="/contact" method="post" onsubmit="event.preventDefault();handleSubmit()">
+          <div class="field">
+            <label for="name">Nom</label>
+            <input id="name" name="name" required placeholder="Ex. Aïssata Traoré">
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required placeholder="exemple@domaine.com">
+          </div>
+          <div class="field">
+            <label for="message">Parlez-moi de votre projet</label>
+            <textarea id="message" name="message" rows="6" required
+              placeholder="Objectifs, audience, deadlines..."></textarea>
+          </div>
+
+          <div style="display:flex;gap:0.75rem;align-items:center">
+            <button class="btn btn-primary" type="submit">Envoyer</button>
+            <button class="btn btn-outline" type="button" onclick="showBrief()">Besoin d'aide ?</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      <div class="foot-grid">
+        <div>
+          <strong>Memlenz</strong> — Développeur & Designer
+          <div class="muted">Basé au Bénin • Disponible pour missions distantes</div>
+        </div>
+
+        <div class="social muted">
+          <a href="https://linkedin.com/in/memlenz">LinkedIn</a>
+          <a href="https://github.com/memlenz">GitHub</a>
+        </div>
+      </div>
+
+      <div style="text-align:center;margin-top:1rem;color:rgba(255,255,255,0.45)">© 2025 Memlenz. Tous droits réservés.
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    // Menu toggle simple (mobile)
+    const toggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('nav ul');
+    if (toggle) {
+      toggle.addEventListener('click', () => {
+        const expanded = toggle.getAttribute('aria-expanded') === 'true';
+        toggle.setAttribute('aria-expanded', String(!expanded));
+        if (nav.style.display === 'flex') nav.style.display = 'none'; else nav.style.display = 'flex';
+      })
+    }
+
+    // Apparition simple des éléments "reveal" (sans dépendance)
+    const reveals = document.querySelectorAll('.reveal');
+    const obs = new IntersectionObserver((entries) => {
+      entries.forEach(e => {if (e.isIntersecting) {e.target.classList.add('visible'); e.target.style.opacity = 1; e.target.style.transform = 'none'} })
+    }, {threshold: 0.12});
+    reveals.forEach(r => {obs.observe(r)})
+
+    // Simulate contact submit (exemple minimal)
+    function handleSubmit() {
+      const name = document.getElementById('name').value || '—';
+      const email = document.getElementById('email').value || '—';
+      // Note : intégrer back-end / endpoint réel en production
+      alert('Merci ' + name + " — votre message a bien été pris en compte. Je vous répondrai à " + email);
+      document.querySelector('form').reset();
+    }
+
+    function showBrief() {
+      alert("Si vous n'êtes pas sûr de votre brief, indiquez : objectif, audience, budget approximatif, deadline.");
+    }
+  </script>
+</body>
+
+</html>
